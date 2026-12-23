@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN" data-phase="sealed">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#e9decd">
+  <title>私人晚餐邀请函 · 致晓璇</title>
+  <meta name="description" content="谨以诚挚之心，邀请你与我共进晚餐。2026年12月27日傍晚5:30，隐松海鲜火锅 · 万象城店。">
+  <meta property="og:title" content="私人晚餐邀请函 · 致晓璇">
+  <meta property="og:description" content="轻触火漆，开启这份邀约。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="assets/images/invitation.jpg">
+  <meta property="og:image:alt" content="私人晚餐邀请函">
+  <meta property="og:image:width" content="1333">
+  <meta property="og:image:height" content="2000">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="assets/images/envelope.png" as="image" type="image/png" fetchpriority="high">
+  <link rel="preload" href="assets/images/invitation.jpg" as="image" type="image/jpeg">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/noto-serif-sc-ui.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+  <noscript>
+    <style>
+      html, body { height: auto !important; min-height: 100%; overflow: auto !important; }
+      .envelope-stage, .music-control, .toast { display: none !important; }
+      .invitation-stage { display: flex !important; pointer-events: auto !important; overflow-y: auto !important; }
+      .invitation-card { opacity: 1 !important; transform: none !important; animation: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <div class="scene__halo"></div>
+    <div class="scene__glow scene__glow--honey"></div>
+    <div class="scene__glow scene__glow--lilac"></div>
+    <div class="scene__grain"></div>
+    <div class="scene__vignette"></div>
+    <span class="mote mote--a"></span>
+    <span class="mote mote--b"></span>
+    <span class="mote mote--c"></span>
+    <span class="mote mote--d"></span>
+    <div class="scene__frame"></div>
+  </div>
+
+  <main class="experience" id="experience">
+    <h1 class="sr-only">致晓璇的私人晚餐邀请函</h1>
+
+    <section class="envelope-stage" id="envelopeStage" aria-label="未开启的晚餐邀请函">
+      <div class="envelope-stage__inner">
+        <header class="envelope-heading">
+          <svg class="crest" viewBox="0 0 48 38" fill="none" aria-hidden="true" focusable="false">
+            <path d="M11.2 29.2 6.4 13.8l10.2 6.2L24 5.4l7.4 14.6 10.2-6.2-4.8 15.4H11.2Z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/>
+            <path d="M12.2 33.4h23.6" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+            <path d="M24 2v5.1M21.7 4.2h4.6" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+            <circle cx="6.4" cy="13.8" r="1.4" fill="currentColor"/>
+            <circle cx="24" cy="5.4" r="1.4" fill="currentColor"/>
+            <circle cx="41.6" cy="13.8" r="1.4" fill="currentColor"/>
+            <circle cx="24" cy="21.5" r="1" fill="currentColor"/>
+          </svg>
+          <p class="overline">
+            <span class="overline__rule" aria-hidden="true"></span>
+            <span class="overline__text">A private dinner invitation</span>
+            <span class="overline__rule" aria-hidden="true"></span>
+          </p>
+        </header>
+
+        <div class="envelope-center">
+          <div class="envelope-aura" aria-hidden="true"></div>
+          <div class="envelope-mat" id="envelopeMat">
+            <div class="envelope-frame">
+              <img class="envelope-image" id="envelopeImage" src="assets/images/envelope.png" width="656" height="976" alt="去背景后的米白色信封，长边竖直、短边横向，半透明封口纸带在背面斜向交叠，左侧有一枚铜红色玫瑰火漆印章。" fetchpriority="high" decoding="async" draggable="false">
+              <span class="envelope-sheen" aria-hidden="true"><i></i></span>
+              <button class="seal-button" id="sealButton" type="button" aria-describedby="sealHint" disabled>
+                <span class="sr-only">开启这份晚餐邀请函</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="seal-hint" id="sealHint">
+          <span class="seal-hint__rule" aria-hidden="true"></span>
+          <span class="seal-hint__text">轻触火漆，开启这份邀约</span>
+          <span class="seal-hint__rule" aria-hidden="true"></span>
+        </p>
+      </div>
+    </section>
+
+    <section class="invitation-stage" id="invitationStage" tabindex="-1" aria-label="晚餐邀请函">
+      <figure class="invitation-card" id="invitationCard">
+        <img class="invitation-image" id="invitationImage" src="assets/images/invitation.jpg" width="1333" height="2000" alt="米白色浮雕花卉晚餐邀请函。A PRIVATE DINNER INVITATION，晚餐邀请函，致：晓璇。谨以诚挚之心，邀请你与我共进晚餐。寻常烟火已共多回，此番设宴，愿与你共赴一场特别之约。DATE &amp; TIME：2026年12月27日，星期日 · 傍晚5:30。LOCATION：隐松海鲜火锅，粤菜 · 万象城店。期待与你共度一个美好的夜晚。WITH WARM REGARDS。" decoding="async" draggable="false">
+      </figure>
+    </section>
+  </main>
+
+  <audio id="bgMusic" src="assets/audio/background-music.mp3" preload="auto" loop playsinline aria-hidden="true"></audio>
+
+  <button class="music-control" id="musicControl" type="button" aria-label="播放背景音乐" aria-controls="bgMusic" title="播放背景音乐" tabindex="-1" data-state="idle">
+    <svg class="music-control__glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path class="music-control__pause" d="M9.2 5.8v12.4M14.8 5.8v12.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <path class="music-control__play" d="M9.2 5.6 18.4 12 9.2 18.4Z" fill="currentColor"/>
+    </svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <p class="sr-only" id="liveStatus" role="status" aria-live="polite" aria-atomic="true"></p>
+</body>
+</html>

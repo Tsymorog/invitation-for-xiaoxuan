@@ -1,0 +1,16 @@
+{
+  "name": "私人晚餐邀请函 · 致晓璇",
+  "short_name": "晚餐邀请函",
+  "description": "谨以诚挚之心，邀请你与我共进晚餐。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9decd",
+  "theme_color": "#e9decd",
+  "icons": [
+    { "src": "assets/images/favicon.png", "sizes": "128x128", "type": "image/png" },
+    { "src": "assets/images/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
