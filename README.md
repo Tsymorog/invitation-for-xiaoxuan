@@ -4,7 +4,9 @@
 
 ![桌面端 · 去背竖放信封的初始状态](docs/preview-envelope.jpg)
 
-> **在线演示**：[https://xiaoxuan-dinner-1227.deed.page/](https://xiaoxuan-dinner-1227.deed.page/) — 已在 390×844（DPR 2）移动视口中验证开封、音乐与触摸流程。该链接由 deed.page 免费匿名托管，页面右下角带托管方自动注入的小徽标（所以音乐按钮放在左下角避让）；若用于长期正式发布，推荐按下方 **GitHub Pages** 指南部署到自己的仓库。
+> **在线地址（GitHub Pages）**：[https://tsymorog.github.io/invitation-for-xiaoxuan/](https://tsymorog.github.io/invitation-for-xiaoxuan/) — 已部署在仓库 [Tsymorog/invitation-for-xiaoxuan](https://github.com/Tsymorog/invitation-for-xiaoxuan)，每次推送到 `main` 由 `.github/workflows/deploy.yml` 自动发布。已在 390×844（DPR 2）移动视口中验证开封、音乐与触摸流程。
+>
+> 另有同一内容的 deed.page 匿名镜像（右下角带托管方自动注入的小徽标，所以音乐按钮放在左下角避让）：[https://xiaoxuan-dinner-1227.deed.page/](https://xiaoxuan-dinner-1227.deed.page/)。
 
 > **信封视觉更新**：开头信封已改为去背景的透明抠图，并透视校正为竖直摆放——两条长边平行竖边框，两条短边平行横边框（656 × 976 RGBA）。原斜放素材完整留档在 `docs/envelope-original.png`；页面其余结构、背景、动画、音乐与邀请函均保持不变。
 
